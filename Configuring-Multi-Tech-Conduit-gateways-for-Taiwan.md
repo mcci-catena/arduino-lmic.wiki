@@ -7,7 +7,7 @@
    - If using the reference site, run the [poly-installer.sh](https://github.com/kersing/multitech-installer/blob/master/poly_installer.sh) script.
    - If using the TTN NYC site, run the [installer.sh](https://github.com/things-nyc/multitech-installer/blob/master/installer.sh) script.
 
-  In either case, choose US as your target region, and choose 
+  In either case, choose US as your target region, and choose the US server.
 
 ## Setup
 1. login to the Conduit as root
