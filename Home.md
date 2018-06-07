@@ -12,7 +12,7 @@ The pages in this wiki have information about how to deploy [arduino-lmic](https
 
 - [arduino-lorawan](https://github.com/mcci-catena/arduino-lorawan) is a useful C++ library that encapsulates the LMIC code to provide the additional functions that are always required. In particular, this library knows about The Things Network requirements, and handles them automatically. The library also adds the infrastructure for supporting external provisioning databases (especially an FRAM) for storing network parameters, OTAA responses, uplink and downlink counters, etc.
 
-- [Catena-Arduino-Platform](https://github.com/mcci-catena/Catena-Arduino-Platform) is a top-level framework that provides a structured way of writing code that is portable across various Catena families, including the Catena 4410, 4420 and 4450. 
+- [Catena-Arduino-Platform](https://github.com/mcci-catena/Catena-Arduino-Platform) is a top-level framework that provides a structured way of writing code that is portable across various Catena families, including the Catena 4410, 4420, 4450, 4460, 4470 and 4551. 
 
 - [Catena-Sketches](https://github.com/mcci-catena/Catena-Sketches) is a family of Arduino sketches for members of the LoRaWAN Catena family. 
    - A very important page for Catena 4450 users is here, under [catena4450m101_sensor](https://github.com/mcci-catena/Catena-Sketches/tree/master/catena4450m101_sensor): [Instructions on setting up the Arduino environment](https://github.com/mcci-catena/Catena-Sketches/blob/master/catena4450m101_sensor/README.md). 
